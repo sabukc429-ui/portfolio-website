@@ -1,0 +1,13 @@
+# Local / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.idea/
+.vscode/
+
+# Original source photo (the site uses the optimised copies in assets/images)
+pic.jpeg
+
+# Generated helper (safe to keep or remove)
+assets/images/make-assets.ps1

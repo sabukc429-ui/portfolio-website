@@ -1,0 +1,22 @@
+{
+  "name": "Sabu Khadka — Portfolio",
+  "short_name": "Sabu Khadka",
+  "description": "Computer Engineering student exploring web development, programming and creative design.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
