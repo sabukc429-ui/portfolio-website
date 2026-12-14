@@ -6,8 +6,8 @@ Plain HTML5, CSS3 and vanilla JavaScript. No frameworks, no build step, no backe
 - **GitHub:** [github.com/sabukc429-ui](https://github.com/sabukc429-ui)
 - **Repository:** [github.com/sabukc429-ui/portfolio-website](https://github.com/sabukc429-ui/portfolio-website)
 - **Email:** [sabukc429@gmail.com](mailto:sabukc429@gmail.com)
-- **Hosting:** Netlify (not deployed yet)
-- **Domain in the SEO tags:** `https://sabukhadka.com.np` — update the HTML, `robots.txt` and `sitemap.xml` if you use a different domain or the Netlify URL.
+- **Live site:** [www.sabukhadka.com.np](https://www.sabukhadka.com.np)
+- **Hosting:** Netlify — production deploys from `main`; the apex domain redirects to `www`.
 
 ---
 
@@ -136,9 +136,7 @@ The first card, **This portfolio**, is real. It is marked **Built** rather than 
 until it is deployed, and it now links to
 `https://github.com/sabukc429-ui/portfolio-website`.
 
-> The repository is currently **private**, so that link will return a 404 for visitors.
-> Make the repository public before sharing the site, or replace the link with a
-> "Repository coming soon" line.
+The repository is public, so the card's repository link works for visitors.
 
 Also update the filter counts in the `.filters` buttons if the number of projects changes.
 The placeholder cover artwork is pure CSS — no fake screenshots were used.
@@ -199,17 +197,21 @@ git commit -m "Update portfolio"
 git push origin main
 ```
 
-### Connect Netlify
+### Netlify (live)
+
+The site is deployed at <https://www.sabukhadka.com.np> from the `main` branch.
+`www` is the primary domain, the apex redirects to it, and HTTPS is active.
+
+If you ever need to recreate the site:
 
 1. Log in to Netlify → **Add new site → Import an existing project**.
-2. Choose GitHub, authorise Netlify, and select `portfolio-website` (private repositories are supported).
+2. Choose GitHub and select `portfolio-website`.
 3. Build command: **leave empty**.
 4. Publish directory: **`.`** (the repository root).
-5. Deploy. `netlify.toml` is already configured with the same publish directory and cache/security headers.
-6. Add your domain under **Domain management**, then enable HTTPS (Netlify does this automatically).
-7. After the domain or Netlify URL is known, update the canonical/Open Graph URLs, `robots.txt` and `sitemap.xml`.
+5. Deploy. `netlify.toml` supplies the publish directory and cache/security headers.
+6. Under **Domain management**, add `sabukhadka.com.np`, set `www` as the primary domain, and let Netlify issue the certificate.
 
-Every push to `main` redeploys the site.
+Every push to `main` redeploys the site automatically.
 
 ---
 
@@ -229,14 +231,14 @@ editor folders, logs and OS metadata.
 
 ---
 
-## Before you launch — quick checklist
+## Before you share it widely — quick checklist
 
 - [ ] Review and update the CV PDF (typos, dates, LinkedIn link).
 - [ ] Replace the LinkedIn and Instagram placeholder URLs.
-- [ ] Make the GitHub repository public, or change the repository link on the portfolio card.
+- [x] Make the GitHub repository public.
 - [ ] Replace or keep the placeholder project slots honestly.
-- [ ] Update the domain in canonicals, `robots.txt` and `sitemap.xml` once Netlify gives you one.
-- [ ] Deploy, test the form once, and switch on Netlify form email notifications.
+- [x] Point the domain and canonical URLs at `https://www.sabukhadka.com.np`.
+- [ ] Test the contact form once and enable Netlify form email notifications.
 - [ ] Test the CV download, mobile menu, page links and project filters on a real phone.
 
 ---
