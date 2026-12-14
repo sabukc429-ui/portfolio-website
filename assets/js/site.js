@@ -12,8 +12,7 @@ const SITE = {
   // Replace each placeholder with your real profile URL.
   socials: {
     github: "https://github.com/sabukc429-ui",
-    linkedin: "https://www.linkedin.com/in/your-username",
-    instagram: "https://www.instagram.com/your-username",
+    linkedin: "https://www.linkedin.com/in/sabu-khadka-9a232a356/",
   },
 };
 

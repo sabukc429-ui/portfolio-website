@@ -93,21 +93,17 @@ const SITE = {
   email: "sabukc429@gmail.com",
   socials: {
     github: "https://github.com/sabukc429-ui",
-    linkedin: "https://www.linkedin.com/in/your-username",
-    instagram: "https://www.instagram.com/your-username",
+    linkedin: "https://www.linkedin.com/in/sabu-khadka-9a232a356/",
   },
 };
 ```
 
-GitHub and email are already set to the real values. **LinkedIn and Instagram are still
-placeholders** — replace them with your real profile URLs. Every `data-social` link and
+GitHub, LinkedIn and email are set to the real values. Every `data-social` link and
 email button updates automatically.
 
-For visitors with JavaScript disabled (and for search engines that read raw HTML), also
-replace the visible placeholders in the six HTML files:
-
-- Search for `your-username` and replace the remaining `href` values (LinkedIn and Instagram only).
-- Search for `sabukc429@gmail.com` if you change your email later.
+The same `href` values are written directly into the HTML for visitors with JavaScript
+disabled and for search engines. If a profile URL changes, update `assets/js/site.js` and
+the matching `href` attributes in the HTML together.
 
 ---
 
@@ -132,8 +128,7 @@ For each card, replace:
 </a>
 ```
 
-The first card, **This portfolio**, is real. It is marked **Built** rather than **Live**
-until it is deployed, and it now links to
+The first card, **This portfolio**, is real. It is marked **Live** and links to
 `https://github.com/sabukc429-ui/portfolio-website`.
 
 The repository is public, so the card's repository link works for visitors.
@@ -235,7 +230,7 @@ editor folders, logs and OS metadata.
 ## Before you share it widely — quick checklist
 
 - [ ] Review and update the CV PDF (typos, dates, LinkedIn link).
-- [ ] Replace the LinkedIn and Instagram placeholder URLs.
+- [x] Add the GitHub and LinkedIn profile URLs.
 - [x] Make the GitHub repository public.
 - [ ] Replace or keep the placeholder project slots honestly.
 - [x] Point the domain and canonical URLs at `https://www.sabukhadka.com.np`.
