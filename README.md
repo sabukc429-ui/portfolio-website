@@ -163,6 +163,7 @@ After the first deploy:
 4. Keep the spam honeypot field (`bot-field`) exactly as it is.
 
 No backend, PHP, database or paid form service is required.
+The form is live on the deployed site; submissions are stored under **Forms → Submissions**.
 Successful submissions are redirected to `thank-you.html`.
 Client-side validation is accessible, with inline messages and focus management.
 
