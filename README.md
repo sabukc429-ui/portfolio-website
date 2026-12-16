@@ -53,10 +53,11 @@ The download buttons use the `download` attribute and the label "CV (PDF)", so n
 changes are needed. If your new CV is more than one page, update the line
 `One page, PDF.` in `contact.html`.
 
-> Review the CV text before publishing. The supplied PDF contains a few things worth
-> checking: "enginnering" is misspelled, the education dates (2014–2016 and 2019–2023)
-> need confirming, and its LinkedIn link contains a space
-> (`linkedin.com/in/sabu khadka`), which makes it invalid.
+> The current PDF was rebuilt from your original CV on 16 December 2026. It keeps the
+> same facts and one-page layout, uses the site's fonts, fixes the spelling
+> ("Engineering", "Secondary", "Arduino"), adds working LinkedIn and GitHub links,
+> removes the phone number, and uses the confirmed dates: Bachelor 2019–2023,
+> Secondary School 2014–2016. The original file is preserved in Git history.
 
 ---
 
@@ -229,12 +230,12 @@ editor folders, logs and OS metadata.
 
 ## Before you share it widely — quick checklist
 
-- [ ] Review and update the CV PDF (typos, dates, LinkedIn link).
+- [x] Rebuild the CV PDF (typos, dates, LinkedIn link, phone number).
 - [x] Add the GitHub and LinkedIn profile URLs.
 - [x] Make the GitHub repository public.
 - [ ] Replace or keep the placeholder project slots honestly.
 - [x] Point the domain and canonical URLs at `https://www.sabukhadka.com.np`.
-- [ ] Test the contact form once and enable Netlify form email notifications.
+- [ ] Turn on Netlify form email notifications (submissions already reach the dashboard).
 - [ ] Test the CV download, mobile menu, page links and project filters on a real phone.
 
 ---
